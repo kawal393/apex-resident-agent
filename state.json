@@ -1,11 +1,11 @@
 {
-  "lastTick": "2026-11-30T23:35:24.030Z",
-  "ticks": 108,
+  "lastTick": "2026-12-01T12:16:41.850Z",
+  "ticks": 109,
   "rail": "https://filmverse-1mil8xwzv4y.qoder.website",
   "build": "91215ecdf248747f",
-  "wallClockSeconds": 2.3,
+  "wallClockSeconds": 2.9,
   "filesChecked": 14,
-  "slowestMs": 2122,
+  "slowestMs": 2754,
   "measured": {
     "rows": 1118,
     "cleared": 0,
@@ -694,6 +694,12 @@
       "ok": true,
       "findings": 0,
       "s": 2.3
+    },
+    {
+      "at": "2026-12-01T12:16:41.850Z",
+      "ok": true,
+      "findings": 0,
+      "s": 2.9
     }
   ]
 }
