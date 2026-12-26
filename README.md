@@ -2,15 +2,15 @@
 
 <!-- guardian:begin -->
 
-## CLEAN — tick 181 at 2026-12-26T15:18:52.848Z
+## CLEAN — tick 182 at 2026-12-26T19:35:47.124Z
 
 Every public file answered, nothing changed since the previous tick, and no credential appeared in a file the world can read. **40 clean ticks in a row.**
 
 | measured | value |
 | --- | --- |
 | public files checked | 14 |
-| slowest response | 3098 ms |
-| tick wall clock | 3.2 s |
+| slowest response | 2465 ms |
+| tick wall clock | 2.5 s |
 | live build | `91215ecdf248747f` |
 | registry rows it can see | 1118 |
 | licences read by a human | 0 |
@@ -33,6 +33,9 @@ _none_
 Append-only memory: [ledger/ticks.jsonl](ledger/ticks.jsonl) · live figures: [state.json](state.json)
 
 <!-- guardian:end -->
+
+See the README below the board for what this is, what it may not do, and how to run it by hand.
+
 
 See the README below the board for what this is, what it may not do, and how to run it by hand.
 
