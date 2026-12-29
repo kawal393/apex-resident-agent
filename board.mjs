@@ -118,3 +118,4 @@ forgets its disk, so a nine-gigabyte model would be re-downloaded every fifteen 
 always-on body. The brain needs a server.
 `;
 }
+// tick-check touch 29 Dec 2026 — comment only, no logic change.
